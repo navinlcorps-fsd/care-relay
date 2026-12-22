@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# Local SQLite database files
+*.db
+*.db-wal
+*.db-shm
+.carerelay/
+
+# Logs and temporary exports
+*.log
+*-export.csv
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
